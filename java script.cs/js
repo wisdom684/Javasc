@@ -1,0 +1,6 @@
+let x = 6;
+let y = 2;
+let n = x + y;
+console.log(x);
+console.log(y);
+console.log(n);
